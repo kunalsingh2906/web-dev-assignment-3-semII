@@ -1,0 +1,77 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 24px;
+  margin-bottom: 44px;
+  padding-bottom: 28px;
+  border-bottom: 1px solid var(--border);
+}
+
+.header-course {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  font-weight: 700;
+  color: var(--green);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+  padding: 3px 10px;
+  border: 1px solid var(--green);
+  border-radius: 4px;
+}
+
+.header-title {
+  font-family: var(--font-mono);
+  font-size: clamp(1.6rem, 4.5vw, 2.6rem);
+  font-weight: 700;
+  color: var(--ink);
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+
+.header-title span {
+  color: var(--green);
+}
+
+.header-sub {
+  font-size: 0.875rem;
+  color: var(--ink-2);
+  margin-top: 8px;
+  font-weight: 600;
+}
+
+.header-badge {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: var(--green-dim);
+  border: 2px solid var(--green);
+  color: var(--green);
+  border-radius: var(--r2);
+  padding: 16px 24px;
+  min-width: 84px;
+  flex-shrink: 0;
+}
+
+.badge-n {
+  font-family: var(--font-mono);
+  font-size: 2.2rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.badge-lbl {
+  font-family: var(--font-mono);
+  font-size: 0.55rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  opacity: 0.7;
+  margin-top: 4px;
+}
+
+@media (max-width: 520px) {
+  .header-badge { display: none; }
+}

@@ -1,0 +1,137 @@
+.srow {
+  border-bottom: 1px solid var(--border);
+  transition: background 0.15s;
+}
+
+.srow:nth-child(even) { background: var(--bg-row-alt); }
+.srow:hover { background: var(--bg-row-hover); }
+
+.srow--hl {
+  animation: rowhl 1s ease;
+}
+
+@keyframes rowhl {
+  0%   { background: rgba(57,231,95,0.18); }
+  100% { background: transparent; }
+}
+
+.srow td {
+  padding: 14px 16px;
+  vertical-align: middle;
+  font-size: 0.92rem;
+}
+
+/* Number */
+.td-num { width: 52px; }
+.row-num {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: var(--ink-3);
+}
+
+/* Name */
+.td-name {
+  font-weight: 800;
+  color: var(--ink);
+  font-size: 0.95rem;
+}
+
+/* Score */
+.td-score { width: 120px; }
+
+.score-val {
+  font-family: var(--font-mono);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--green);
+}
+
+.score-inp {
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+  width: 74px;
+  padding: 6px 10px;
+  border: 2px solid var(--green);
+  border-radius: var(--r);
+  background: var(--bg);
+  color: var(--ink);
+  outline: none;
+}
+
+.score-inp:focus {
+  box-shadow: 0 0 0 3px var(--green-glow);
+}
+
+/* Status */
+.td-status { width: 100px; }
+
+.status {
+  display: inline-block;
+  padding: 4px 14px;
+  border-radius: 20px;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 700;
+  border: 1px solid;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.status--pass {
+  background: var(--pass-bg);
+  color: var(--pass);
+  border-color: var(--pass-bd);
+}
+
+.status--fail {
+  background: var(--fail-bg);
+  color: var(--fail);
+  border-color: var(--fail-bd);
+}
+
+/* Actions */
+.td-actions {
+  width: 150px;
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.btn {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 5px 14px;
+  border-radius: var(--r);
+  border: 1.5px solid;
+  cursor: pointer;
+  transition: all 0.14s;
+  letter-spacing: 0.04em;
+}
+
+.btn-edit {
+  background: transparent;
+  color: var(--green);
+  border-color: var(--green);
+}
+.btn-edit:hover {
+  background: var(--green);
+  color: var(--bg);
+}
+
+.btn-save {
+  background: var(--green);
+  color: var(--bg);
+  border-color: var(--green);
+}
+.btn-save:hover { opacity: 0.85; }
+
+.btn-cancel {
+  background: transparent;
+  color: var(--ink-2);
+  border-color: var(--border);
+}
+.btn-cancel:hover {
+  background: var(--border);
+  color: var(--ink);
+}

@@ -1,0 +1,51 @@
+/* === STUDENT SCOREBOARD — Dark Green Retro Theme === */
+
+:root {
+  --bg:           #0d1f0f;
+  --bg-card:      #122214;
+  --bg-card-2:    #162a18;
+  --bg-row-alt:   #0f1e11;
+  --bg-row-hover: #1a3320;
+
+  --ink:          #d6f5d6;
+  --ink-2:        #7dab7d;
+  --ink-3:        #3d6b3d;
+
+  --green:        #39e75f;
+  --green-dim:    rgba(57,231,95,0.12);
+  --green-glow:   rgba(57,231,95,0.25);
+
+  --pass:         #39e75f;
+  --pass-bg:      rgba(57,231,95,0.10);
+  --pass-bd:      rgba(57,231,95,0.35);
+
+  --fail:         #ff5f5f;
+  --fail-bg:      rgba(255,95,95,0.10);
+  --fail-bd:      rgba(255,95,95,0.35);
+
+  --border:       #1f3d22;
+  --shadow:       0 4px 24px rgba(0,0,0,0.4);
+
+  --font-main:  'Nunito', sans-serif;
+  --font-mono:  'Space Mono', monospace;
+
+  --r:  6px;
+  --r2: 14px;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: var(--font-main);
+  background: var(--bg);
+  color: var(--ink);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  background-image: radial-gradient(ellipse at top, #1a3320 0%, #0d1f0f 60%);
+}
+
+.shell {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 52px 20px 80px;
+}
